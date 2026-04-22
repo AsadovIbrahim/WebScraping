@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\repositories\\newsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\repositories\\newsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\webscrapingpractic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\webscrapingpractic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\services\\scrapeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\services\\scrapeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\models\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\models\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\repositories\\inewsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\repositories\\inewsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|c:\\users\\thinkbook\\source\\repos\\webscrapingpractic\\webscrapingpractic\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{174AE14F-CD1A-410E-AA39-0E2934BE88AB}|WebScrapingPractic\\WebScrapingPractic.csproj|solutionrelative:webscrapingpractic\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebScrapingPractic",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\WebScrapingPractic.csproj",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\WebScrapingPractic.csproj",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\WebScrapingPractic.csproj",
+              "RelativeToolTip": "WebScrapingPractic\\WebScrapingPractic.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T09:54:42.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScrapeService.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Services\\ScrapeService.cs",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\Services\\ScrapeService.cs",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Services\\ScrapeService.cs",
+              "RelativeToolTip": "WebScrapingPractic\\Services\\ScrapeService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:52:18.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "WebScrapingPractic\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:31:15.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Repositories\\NewsRepository.cs",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\Repositories\\NewsRepository.cs",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Repositories\\NewsRepository.cs",
+              "RelativeToolTip": "WebScrapingPractic\\Repositories\\NewsRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:21:28.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Program.cs",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\Program.cs",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Program.cs",
+              "RelativeToolTip": "WebScrapingPractic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:17:57.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "INewsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Repositories\\INewsRepository.cs",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\Repositories\\INewsRepository.cs",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Repositories\\INewsRepository.cs",
+              "RelativeToolTip": "WebScrapingPractic\\Repositories\\INewsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:24:24.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "News.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Models\\News.cs",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\Models\\News.cs",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Models\\News.cs",
+              "RelativeToolTip": "WebScrapingPractic\\Models\\News.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:17:45.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebScrapingPractic\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-21T09:48:11.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\appsettings.json",
+              "RelativeDocumentMoniker": "WebScrapingPractic\\appsettings.json",
+              "ToolTip": "C:\\Users\\ThinkBook\\source\\repos\\WebScrapingPractic\\WebScrapingPractic\\appsettings.json",
+              "RelativeToolTip": "WebScrapingPractic\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-21T09:18:00.449Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

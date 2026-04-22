@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "WebScrapingPractic.Controllers.NewsController",
+    "Method": "GetAllNews",
+    "RelativePath": "api/News/getallnews",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebScrapingPractic.Controllers.NewsController",
+    "Method": "Scrape",
+    "RelativePath": "api/News/scrape",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
